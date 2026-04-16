@@ -1,0 +1,13 @@
+Employee_ID,Name,Department,Salary,City
+101,Alice,HR,50000,New York
+102,Bob,IT,60000,Chicago
+103,Charlie,Finance,55000,Boston
+104,David,IT,62000,Chicago
+105,Eva,HR,50000,New York
+101,Alice,HR,50000,New York
+106,Frank,Marketing,58000,Seattle
+107,Grace,Finance,57000,Boston
+102,Bob,IT,60000,Chicago
+108,Helen,Marketing,59000,Seattle
+109,Ian,IT,61000,Chicago
+105,Eva,HR,50000,New York
